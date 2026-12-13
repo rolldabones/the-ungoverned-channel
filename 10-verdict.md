@@ -1,6 +1,8 @@
 # 10 · Verdict, Stress-Tested
 
-**Status:** [✓ final] · v1.0.3 · 20 October 2026 (KST)
+**Status:** [✓ final] · v1.0.4 · 14 December 2026 (KST)
+
+> **General availability note, 14 December 2026 (KST).** The re-run at general availability (`05`, re-check note of this date) breaks no ledger row. Three vendor controls are recorded against the thesis: search narrowed to channels Claude is in, the permission checker and the access cap in Slack Connect channels. Two findings move adversely: a new credential applies across all of Slack by default, and there is no per-action log of every task and who asked. The claim below stands as written.
 
 > **Correction, 17 August 2026 (KST).** This file carried the claim that the legacy Claude in Slack app was force-migrated on 3 August 2026. **That claim is struck.** It was struck in v1.4.0 on 13 August 2026 against the vendor's own migration documentation, and the correction reached `02-timeline.md` and `05-feature-control-ledger.md` but not this file. Claude Tag replaces the earlier app *in place*: the same Slack app and `@Claude` handle remain, no data migrates, pairing the workspace defaults every scope to New, and Legacy is deprecated on an ~~**account-specific** cutover date~~ [superseded v1.5.0: the Legacy version was retired in every paired workspace on 5 October 2026, see `02-timeline.md`] after which Legacy scopes stop responding. There was no blanket automatic conversion on 3 August 2026.
 

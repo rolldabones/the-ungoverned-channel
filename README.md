@@ -2,14 +2,14 @@
 
 **A living case study of agentic AI in multiplayer workflows: Claude in Slack and Claude Tag**
 
-**Version:** 1.6.0 · **Status:** [✓ final baseline · living document, updated as new information arises] · **Last updated:** 27 November 2026 (Asia/Seoul)
+**Version:** 2.0.0 · **Status:** [✓ general-availability edition · living document, updated as new information arises] · **Last updated:** 14 December 2026 (Asia/Seoul)
 **Author:** Son-U Michael Paik · **License:** CC BY-SA 4.0
 
 ---
 
 ## What this is
 
-This repository is a case study in progress. Its subject is the deployment of a persistent, multiplayer AI agent inside an enterprise messaging platform: Anthropic's Claude in Slack, and specifically Claude Tag, launched in beta on 23 June 2026. Its question is whether such a deployment can be governed to the standard that mature AI governance, risk management and compliance frameworks require, and if so at what cost.
+This repository is a case study in progress. Its subject is the deployment of a persistent, multiplayer AI agent inside an enterprise messaging platform: Anthropic's Claude in Slack, and specifically Claude Tag, launched in beta on 23 June 2026 and generally available since 8 December 2026. Its question is whether such a deployment can be governed to the standard that mature AI governance, risk management and compliance frameworks require, and if so at what cost.
 
 The working thesis, stated so it can be attacked:
 
@@ -98,7 +98,7 @@ CC BY-SA 4.0 ([LICENSE.md](LICENSE.md)). Commercial use is permitted under this 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *The Ungoverned Channel: A Living Case Study of Agentic AI in Multiplayer Workflows*, v1.6.0. 2026. https://github.com/rolldabones/the-ungoverned-channel
+> Paik, Son-U Michael. *The Ungoverned Channel: A Living Case Study of Agentic AI in Multiplayer Workflows*, v2.0.0. 2026. https://github.com/rolldabones/the-ungoverned-channel
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 

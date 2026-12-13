@@ -1,6 +1,6 @@
 # 09 · Compensating Controls: Conditions of Governability
 
-**Status:** [✓ final] · v1.1.3 · 2 November 2026 (KST)
+**Status:** [✓ final] · v1.1.4 · 14 December 2026 (KST)
 
 > **Re-check note, 15 October 2026 (KST).** C2, C3 and C7 are rebuilt against the vendor's data-lifecycle and response-control pages read that day (`12` Q1, Q4, Q5 resolved); C11 is added so that ledger rows 10 and 11 have controls. The 8 September 2026 condition on C7 is discharged: what removal achieves is now documented, and it is nothing.
 
@@ -24,7 +24,7 @@ Each control is stated with its test, because a control that cannot be tested is
 
 **C9. Ongoing classification function** (regulatory file `07`). A standing review, quarterly at minimum, of what channels actually use the agent for, mapped against EU Annex III categories, Korea's high-impact domains and applicable sectoral rules, with authority to remove the agent from drifted channels. *Test:* the review's output is a dated register naming channels, uses and classifications. This control has no vendor equivalent and no standard-catalog equivalent yet; it is the study's principal original recommendation.
 
-**C10. Deployer-side log custody** (row 9). Audit console output exported and retained under the deployer's retention schedule, with the reconstruction gap (memory state and non-determinism) documented in the risk register rather than discovered during an incident. *Test:* logs are producible for a sampled 90-day-old event.
+**C10. Deployer-side log custody** (row 9). Audit console output exported and retained under the deployer's retention schedule, with the reconstruction gap (memory state and non-determinism) documented in the risk register rather than discovered during an incident. *Test:* logs are producible for a sampled 90-day-old event. *General availability note, 14 December 2026 (KST):* the vendor states there is no per-action log of every task and who asked, and its network events export is best effort (`13` item 38). C10's custody duty therefore extends to each connected tool's own audit log, where the agent's service accounts appear, and, on the Enterprise plan with the Compliance API enabled, to session transcripts. The test stands.
 
 **C11. Bundle provisioning as a privileged change** (rows 10, 11). Access bundles give the organizational agent its connections and credentials; a change to a bundle or to where it applies is a privileged change and goes through the same named approval as a production access grant, with every granted connection mapped to the named owner under C1 and the requesting human recorded in commit and pull-request bodies where code is produced. *Test:* every bundle change in the audit log has a matching approval record; a sample of merged pull requests authored by the Claude GitHub App names the requesting human in the body.
 

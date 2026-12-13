@@ -2,6 +2,25 @@
 
 All notable changes to this case study are documented here. Superseded claims are marked in place, never deleted. The update protocol in the README defines what triggers an entry.
 
+## [2.0.0] · 2026-12-14 · General-availability edition: the re-run at general availability
+
+Claude Tag became generally available in Slack on 8 December 2026, on the Team and Enterprise plans (`13` item 34). This is the re-run the study has committed to since 13 August 2026 (`05`) and the update the v1.6.0 ruling held new ledger controls for. The announcement and six documentation pages were read in full in a browser on 14 December 2026 (KST) (`13` items 32 and 34 to 40). A major version because the ledger and verdict are re-checked against the product at general availability; v1.6.0 stands as the beta edition. **No ledger row is broken; the thesis stands.** Every superseded claim is marked in place and nothing is deleted.
+
+- **`05-feature-control-ledger.md` to v1.3.0.** General-availability re-check note: rows 2, 4, 10 and 11 stand or are confirmed; rows 3 and 6 gain vendor controls (search narrowed to channels Claude is in; a permission checker in auto mode, recorded as a model reviewing a model); row 5 moves adversely (the first credential for a service applies in all of Slack on save); row 7 narrows on Slack Connect; row 8's public beta limb is narrowed; row 9 is qualified adversely (no per-action log of every task and who asked; network events export best effort). The availability exclusions are recorded with the one reason the vendor states, for Zero Data Retention (ZDR) only. No new compensating control is added in this release.
+- **`12-open-questions.md` to v1.4.0.** Q2: "which still cannot delete them" superseded (a single session can be deleted through a Compliance API endpoint in beta); the activity-log Unknown narrowed against the audit page, with the Help Center conflict recorded. Q3 narrowed on Slack Connect. Q7 adds the new deletion path and the audit-log gaps.
+- **`08-privilege-discovery-legal-process.md` to v1.2.0.** Section B: the new deletion path, deletions not recorded in the audit log and the deletions that run only through the vendor.
+- **`07-regulatory-mapping.md` to v1.1.9.** The public beta premise of the GDPR paragraph superseded; a new paragraph on the availability exclusions (separate organization for ZDR; no data residency against GDPR Chapter V and Korea's PIPA transfer provisions; protected health information), both flagged for counsel.
+- **`03-product-architecture.md` to v1.2.0.** Rows added for the availability exclusions and the permission checker.
+- **`09-compensating-controls.md` to v1.1.4.** C10 general-availability note; the test stands.
+- **`10-verdict.md` to v1.0.4.** General-availability note; the claim stands as written.
+- **`11-predictions-register.md` to v1.1.3.** P2 and P4 annotated; scoring stands.
+- **`13-sources.md` to v1.3.0.** Item 32 re-read; items 34 to 40 added in Tier 3 after item 33, none renumbered.
+- **`02-timeline.md` to v1.4.0.** Row for 8 December 2026.
+- **Not re-read for this release:** `01`, `04`, `06` and `14`. They are unchanged and are re-read at the next scheduled sweep.
+- **Version occurrences.** `README.md` masthead, What this is and How to Cite block, and `CITATION.cff` `version` and `date-released`, to 2.0.0 and 2026-12-14.
+
+Prepared with Claude, approved by Michael Paik.
+
 ## [1.6.0] · 2026-11-27 · Vendor re-check under update protocol trigger 1: transcripts readable, sessions can expire
 
 The vendor's *Data lifecycle and deletion* page (`13` item 32), re-read in a browser on 27 November 2026 (KST) after an outside reader flagged the change, no longer says what the study quoted on 15 October 2026. Two product changes, date of change Unknown: (1) on the Enterprise plan with the Compliance API enabled, an organization can list Claude Tag sessions and read their transcripts through the API, which still cannot delete them; (2) a Claude Tag **Retention policy**, in beta and available to a limited set of organizations, lets an Owner set a period of 30 days or more after which inactive sessions are deleted with their transcripts, not memory. Data exports still exclude transcripts and memory, memory still does not expire, and no control deletes a single thread's transcript. A currency update, not a correction of substance: the study was accurate when read. Every superseded claim is marked in place and nothing is deleted.

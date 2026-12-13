@@ -1,6 +1,6 @@
 # 02 · Timeline
 
-**Status:** [↻ living record, append-only] · v1.3.1 · 20 October 2026 (KST)
+**Status:** [↻ living record, append-only] · v1.4.0 · 14 December 2026 (KST)
 
 Entries are dated, sourced (see `13-sources.md`) and never rewritten after entry: superseded text is struck in place with a pointer and never deleted; each correction is appended (see Corrections, below).
 
@@ -24,6 +24,7 @@ Entries are dated, sourced (see `13-sources.md`) and never rewritten after entry
 | 3 Aug 2026 | **Reported as** the forced-migration date for the legacy Claude in Slack app. See the correction below: no blanket automatic conversion occurred on this date | Widely repeated in third-party coverage; not borne out by the vendor's own migration documentation |
 | 13 Aug 2026 | **Verified against first-party documentation.** Claude Tag replaces the earlier app **in place**: the same Slack app and `@Claude` handle remain and **no data migrates**. Pairing the workspace in the Claude console **defaults every scope to New**; admins may pin a scope to Off, Legacy, New or Inherit. ~~Legacy is being deprecated on an **account-specific cutover date** set with the account team~~ [superseded v1.5.0, see the 5 Oct 2026 row], after which scopes still on Legacy **stop responding** until switched to New. Claude Tag remains in public beta | The vendor-paced pressure is real but differently shaped: not a silent mass conversion on a fixed public date, but a default-to-New at pairing plus a ~~private, per-account~~ deprecation deadline enforced by loss of service |
 | 5 Oct 2026 | **Legacy retired in paired workspaces.** The vendor's migration page, read 15 Oct 2026 (KST): "Since October 5, 2026, the earlier Claude in Slack app, shown as Legacy in admin settings, no longer answers in channels of a workspace paired with your Claude organization"; a channel still set to Legacy gets a retirement notice; "You also can't switch a workspace or channel to Legacy anymore." Direct messages unaffected; unpaired workspaces still answer Pro and Max users from the earlier app. Claude Tag remains in public beta | The cutover the v1.4.0 entry described as account-specific was fixed and public. The pressure the study named is confirmed in kind and corrected in shape: a vendor-set date, visible to anyone who read the page, that the deployer could not move |
+| 8 Dec 2026 | **General availability.** Claude Tag is generally available in Slack on the Team and Enterprise plans; not available to organizations with ZDR, a CMEK policy or the HIPAA configuration for Claude Code and Cowork (local mode); no data residency; outside the BAA | Read in full 14 Dec 2026 (KST), `13` item 34; the study is re-run as v2.0.0 |
 
 ## Corrections
 
