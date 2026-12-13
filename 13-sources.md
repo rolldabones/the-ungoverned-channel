@@ -1,6 +1,6 @@
 # 13 · Sources
 
-**Status:** [↻ living record] · v1.3.0 · 14 December 2026 (KST)
+**Status:** [↻ living record] · v1.3.1 · 14 December 2026 (KST)
 
 Tiered per the authority hierarchy in `01`. Sources are cited in the tier they occupy, not the tier their confidence implies. Accessed 11–12 July 2026 unless noted.
 
@@ -37,7 +37,7 @@ Tiered per the authority hierarchy in `01`. Sources are cited in the tier they o
 36. Anthropic, Claude Tag documentation, "Use Claude Tag at a healthcare organization." claude.com/docs/claude-tag/admins/healthcare. Read in full 14 December 2026 (KST). (Outside the BAA; separate Claude organization as the alternative; transcripts keep what Claude read after the Slack message is deleted; deletion beyond the admin controls requested by email to the vendor.)
 37. Anthropic, Claude Tag documentation, "Restrict where Claude Tag operates." claude.com/docs/claude-tag/admins/restrict-access. Read in full 14 December 2026 (KST). (Default open invocation; search narrowing; Slack Connect access cap and the other company's access to channel notes; controls that aren't available; delegated administration and channel managers.)
 38. Anthropic, Claude Tag documentation, "Review what Claude Tag has done." claude.com/docs/claude-tag/admins/audit. Read in full 14 December 2026 (KST). (No per-action log of every task and who asked; network events export best effort.)
-39. Anthropic, Claude Tag documentation, "Troubleshoot Claude Tag setup." claude.com/docs/claude-tag/admins/troubleshooting. Read 14 December 2026 (KST), the entries on restricted compliance settings and on the permission checker. (Restricted compliance configurations, no setting lifts them; auto mode permission checker running on another Claude model.)
+39. Anthropic, Claude Tag documentation, "Troubleshoot Claude Tag setup." claude.com/docs/claude-tag/admins/troubleshooting. Read 14 December 2026 (KST), the entries on restricted compliance settings and on the permission checker. (Restricted compliance configurations, no setting lifts them; auto mode permission checker running on another Claude model. The restricted compliance entry gives retention as the reason for "a restricted compliance configuration, such as Zero Data Retention (ZDR)", as a class; noted in v2.0.1.)
 40. Anthropic Help Center, "What is Claude Tag?" support.claude.com/en/articles/15594475-what-is-claude-tag. Read in full 14 December 2026 (KST). (Describes the Activity page as listing all network calls, which conflicts with item 38; the study relies on item 38.)
 
 ## Tier 4 · Security research

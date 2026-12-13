@@ -2,7 +2,7 @@
 
 **A living case study of agentic AI in multiplayer workflows: Claude in Slack and Claude Tag**
 
-**Version:** 2.0.0 · **Status:** [✓ general-availability edition · living document, updated as new information arises] · **Last updated:** 14 December 2026 (Asia/Seoul)
+**Version:** 2.0.1 · **Status:** [✓ general-availability edition · living document, updated as new information arises] · **Last updated:** 14 December 2026 (Asia/Seoul)
 **Author:** Son-U Michael Paik · **License:** CC BY-SA 4.0
 
 ---
@@ -98,7 +98,7 @@ CC BY-SA 4.0 ([LICENSE.md](LICENSE.md)). Commercial use is permitted under this 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *The Ungoverned Channel: A Living Case Study of Agentic AI in Multiplayer Workflows*, v2.0.0. 2026. https://github.com/rolldabones/the-ungoverned-channel
+> Paik, Son-U Michael. *The Ungoverned Channel: A Living Case Study of Agentic AI in Multiplayer Workflows*, v2.0.1. 2026. https://github.com/rolldabones/the-ungoverned-channel
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 

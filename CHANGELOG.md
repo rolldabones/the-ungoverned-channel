@@ -2,6 +2,15 @@
 
 All notable changes to this case study are documented here. Superseded claims are marked in place, never deleted. The update protocol in the README defines what triggers an entry.
 
+## [2.0.1] · 2026-12-14 · Patch: the reason for the other exclusions narrowed
+
+v2.0.0 recorded the vendor's reason for the Zero Data Retention (ZDR) exclusion and called the reason for the other exclusions Unknown. The vendor's troubleshooting page (`13` item 39), read for v2.0.0, gives the same reason, retention of channel memory and session transcripts, for "a restricted compliance configuration, such as Zero Data Retention (ZDR)", as a class, and the data-lifecycle page uses the same class. Neither page says whether the customer-managed encryption (CMEK) and HIPAA configurations belong to it. "Unknown" is superseded in place by that narrower statement; the absence of data residency still has no stated reason. Found by Michael Paik's grading read of the LinkedIn post on the re-run, 14 December 2026; missed by the v2.0.0 review.
+
+- `03-product-architecture.md` to v1.2.1, `05-feature-control-ledger.md` to v1.3.1, `07-regulatory-mapping.md` to v1.1.10 and `13-sources.md` to v1.3.1. No finding, row or score changes.
+- README masthead and How to Cite block, and `CITATION.cff` `version`, to 2.0.1. `date-released` stays 2026-12-14.
+
+Prepared with Claude, approved by Michael Paik.
+
 ## [2.0.0] · 2026-12-14 · General-availability edition: the re-run at general availability
 
 Claude Tag became generally available in Slack on 8 December 2026, on the Team and Enterprise plans (`13` item 34). This is the re-run the study has committed to since 13 August 2026 (`05`) and the update the v1.6.0 ruling held new ledger controls for. The announcement and six documentation pages were read in full in a browser on 14 December 2026 (KST) (`13` items 32 and 34 to 40). A major version because the ledger and verdict are re-checked against the product at general availability; v1.6.0 stands as the beta edition. **No ledger row is broken; the thesis stands.** Every superseded claim is marked in place and nothing is deleted.

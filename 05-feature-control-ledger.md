@@ -1,6 +1,6 @@
 # 05 · The Feature-Control Ledger
 
-**Status:** [✓ final] · v1.3.0 · 14 December 2026 (KST) · re-checked against first-party product documentation 14 December 2026 (KST), at general availability
+**Status:** [✓ final] · v1.3.1 · 14 December 2026 (KST) · re-checked against first-party product documentation 14 December 2026 (KST), at general availability
 
 > **Re-check note, 14 December 2026 (KST), general availability.** Update protocol trigger 1, and the re-run this ledger has called for since 13 August 2026. Claude Tag became generally available in Slack on 8 December 2026, on the Team and Enterprise plans (`13` item 34). The announcement and six documentation pages were read in full in a browser this day (`13` items 32 and 34 to 40). **No row is broken.** Rows move as follows.
 >
@@ -16,7 +16,7 @@
 > - **Row 11** is confirmed at general availability. By default anyone in a connected workspace can invoke Claude in channels, with or without a Claude account, until an Owner narrows it.
 > - **Row 1** stands unchanged.
 >
-> **Availability exclusions** at general availability are recorded in `03` and `07`. Claude Tag is not available to organizations with Zero Data Retention (ZDR), a customer-managed encryption (CMEK) policy or the Health Insurance Portability and Accountability Act (HIPAA) configuration applied to Claude Code (local mode) and Cowork (local mode). It does not support data residency, and it is outside the Business Associate Agreement (BAA). The vendor states a reason for ZDR only: "Claude Tag retains channel memory and session transcripts. Because of that retention" it is unavailable. For the other exclusions the reason is Unknown.
+> **Availability exclusions** at general availability are recorded in `03` and `07`. Claude Tag is not available to organizations with Zero Data Retention (ZDR), a customer-managed encryption (CMEK) policy or the Health Insurance Portability and Accountability Act (HIPAA) configuration applied to Claude Code (local mode) and Cowork (local mode). It does not support data residency, and it is outside the Business Associate Agreement (BAA). The vendor states a reason for ZDR only: "Claude Tag retains channel memory and session transcripts. Because of that retention" it is unavailable. ~~For the other exclusions the reason is Unknown.~~ [narrowed 14 December 2026 (KST), v2.0.1: the troubleshooting page gives the same reason for "a restricted compliance configuration, such as Zero Data Retention (ZDR)", as a class (`13` item 39); whether the CMEK and HIPAA configurations belong to that class is not stated; the reason for the absence of data residency is Unknown].
 
 > **Re-check note, 15 October 2026 (KST), update protocol trigger 1.** Three vendor pages were read this day: *Migrate from the earlier Claude in Slack* (claude.com/docs/claude-tag/admins/migrate-from-earlier), *Data lifecycle and deletion* (claude.com/docs/claude-tag/concepts/data-lifecycle) and *Control when Claude Tag responds* (claude.com/docs/claude-tag/users/when-claude-responds). Four rows move.
 >
