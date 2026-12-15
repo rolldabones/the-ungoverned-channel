@@ -2,6 +2,15 @@
 
 All notable changes to this case study are documented here. Superseded claims are marked in place, never deleted. The update protocol in the README defines what triggers an entry.
 
+## [2.0.2] · 2026-12-15 · Patch: the English title of the Korean AI statute
+
+On Michael Paik's instruction of 15 December 2026 (KST), the Act's English title, given in `07` as "framework act on the development of artificial intelligence and establishment of trust" and in `13` item 4 as "Framework Act on the Development of Artificial Intelligence and Establishment of Trust", now reads "Framework Act on the Development of Artificial Intelligence and the Creation of a Foundation for Trust", the translation of the Korea Legislation Research Institute (KLRI), read on 15 December 2026 (KST) at elaw.klri.re.kr, the same correction as ai-governance-for-boards v1.9.3. A rendering of the title, not a claim: no finding, row or score changes.
+
+- `07-regulatory-mapping.md` to v1.1.11 and `13-sources.md` to v1.3.2.
+- README masthead and How to Cite block, and `CITATION.cff` `version` and `date-released`, to 2.0.2.
+
+Prepared with Claude, approved by Michael Paik.
+
 ## [2.0.1] · 2026-12-14 · Patch: the reason for the other exclusions narrowed
 
 v2.0.0 recorded the vendor's reason for the Zero Data Retention (ZDR) exclusion and called the reason for the other exclusions Unknown. The vendor's troubleshooting page (`13` item 39), read for v2.0.0, gives the same reason, retention of channel memory and session transcripts, for "a restricted compliance configuration, such as Zero Data Retention (ZDR)", as a class, and the data-lifecycle page uses the same class. Neither page says whether the customer-managed encryption (CMEK) and HIPAA configurations belong to it. "Unknown" is superseded in place by that narrower statement; the absence of data residency still has no stated reason. Found by Michael Paik's grading read of the LinkedIn post on the re-run, 14 December 2026; missed by the v2.0.0 review.
