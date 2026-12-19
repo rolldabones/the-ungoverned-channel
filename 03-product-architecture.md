@@ -1,6 +1,6 @@
 # 03 · Product Architecture and Control Surfaces
 
-**Status:** [✓ final] · v1.2.1 · 14 December 2026 (KST)
+**Status:** [✓ final] · v1.3.0 · 19 December 2026 (KST)
 
 ## What the product is
 
@@ -29,6 +29,7 @@ Recording these accurately matters, because the study's thesis is not that contr
 | Data handling | Commercial Slack data handled per Anthropic's data processing agreement (DPA); not used for training by default | ~~Vendor-held memory remains non-enumerable by the deployer~~ [superseded 20 October 2026: memory files are enumerable by an Owner (`12` Q5)]. Session transcripts cannot be deleted per thread, earlier memory versions remain stored until the scope's data is deleted, and neither transcripts nor memory are in the organization's data exports (`12` Q2) [27 November 2026 (KST): transcripts can be listed and read, not deleted, through the Compliance API on the Enterprise plan, and inactive sessions can be deleted under the Claude Tag Retention policy, in beta and available to a limited set of organizations] |
 | Availability exclusions [added 14 December 2026 (KST), general availability 8 December 2026] | Team and Enterprise plans only; not available to organizations with Zero Data Retention (ZDR), a customer-managed encryption (CMEK) policy or the Health Insurance Portability and Accountability Act (HIPAA) configuration applied to Claude Code (local mode) and Cowork (local mode); no data residency; outside the Business Associate Agreement (BAA) | States a reason for ZDR only: retention of channel memory and session transcripts. ~~For the other exclusions the reason is Unknown.~~ [narrowed 14 December 2026 (KST), v2.0.1: the troubleshooting page gives the same reason for "a restricted compliance configuration, such as Zero Data Retention (ZDR)", as a class (`13` item 39); whether the CMEK and HIPAA configurations belong to that class is not stated; the reason for the absence of data residency is Unknown]. A restricted compliance configuration adopted after pairing deletes nothing already stored and stops Claude responding (`13` items 32 and 35) |
 | Permission checker [added 14 December 2026 (KST)] | Channel sessions and routines run in auto mode, in which a checker running on another Claude model reviews each action and can stop it | Is a model reviewing a model, not a deterministic rule; turning that model off for the organization changes what it blocks (`13` item 39) |
+| Repository access level [added 19 December 2026 (KST)] | An Owner or a Claude Tag admin can set a GitHub repository to Read-only; in a channel the agent can then clone it and read its issues and pull requests, and cannot push, open pull requests or comment | Is not the default: a repository starts at Read and write. Cannot be set on an **Every repository in** grant or on a registered GitHub Enterprise host, both always Read and write. Is overridden by any other grant that gives the channel write access. Does not apply in one-to-one direct messages from members who have connected a Claude account (`13` item 41) |
 
 ## The architectural observation that organizes everything else
 

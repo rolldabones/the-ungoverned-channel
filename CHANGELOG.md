@@ -2,6 +2,17 @@
 
 All notable changes to this case study are documented here. Superseded claims are marked in place, never deleted. The update protocol in the README defines what triggers an entry.
 
+## [2.1.0] · 2026-12-19 · Read-only repository access and a second approver
+
+Update protocol trigger 1, a product change documented by the vendor. The vendor's *Configure GitHub access* page was read in full in a browser on 19 December 2026 (KST) (`13` item 41). It was not among the pages read for v2.0.0, and the date the Read-only level was added is Unknown. **No ledger row is broken; the thesis stands.** Michael Paik ruled on 19 December 2026 (KST) that the additions ship the same day, as an exception to one release per repository per month. Nothing is superseded and nothing is deleted.
+
+- **`05-feature-control-ledger.md` to v1.4.0.** Re-check note. Row 5 gains a vendor control, the Read-only level, which is not the default and which any other write grant overrides. Row 10 moves adversely: the human who asked for a change can be the only one who approves it. One addition to the control column of each row.
+- **`09-compensating-controls.md` to v1.2.0.** C4 companion: Read-only unless the approved use case needs writes, and no grant of every repository in an account. C11 companion: the same named approval for a repository granted without a bundle, and an approval by someone other than the requesting human. Both tests extended.
+- **`03-product-architecture.md` to v1.3.0.** Row added for the repository access level.
+- **`13-sources.md` to v1.4.0.** Item 41 added in Tier 3 after item 40, none renumbered.
+- **Not changed, recorded.** `02` takes no row, because the date of the change is Unknown. `10` stands as written. `11` and `12`: no prediction is scored and no open question is resolved by the page.
+- **Version occurrences.** `README.md` masthead and How to Cite block, and `CITATION.cff` `version`, to 2.1.0. `date-released` stays 2026-12-19.
+
 ## [2.0.3] · 2026-12-19 · Patch: production credit lines removed
 
 Patch release, on Michael Paik's ruling of 19 December 2026 (KST): production credit lines are removed from this repository. No finding, control or prediction changes. A further December release, as an exception to one release per repository per month.

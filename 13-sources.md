@@ -1,6 +1,6 @@
 # 13 · Sources
 
-**Status:** [↻ living record] · v1.3.2 · 15 December 2026 (KST)
+**Status:** [↻ living record] · v1.4.0 · 19 December 2026 (KST)
 
 Tiered per the authority hierarchy in `01`. Sources are cited in the tier they occupy, not the tier their confidence implies. Accessed 11–12 July 2026 unless noted.
 
@@ -39,6 +39,7 @@ Tiered per the authority hierarchy in `01`. Sources are cited in the tier they o
 38. Anthropic, Claude Tag documentation, "Review what Claude Tag has done." claude.com/docs/claude-tag/admins/audit. Read in full 14 December 2026 (KST). (No per-action log of every task and who asked; network events export best effort.)
 39. Anthropic, Claude Tag documentation, "Troubleshoot Claude Tag setup." claude.com/docs/claude-tag/admins/troubleshooting. Read 14 December 2026 (KST), the entries on restricted compliance settings and on the permission checker. (Restricted compliance configurations, no setting lifts them; auto mode permission checker running on another Claude model. The restricted compliance entry gives retention as the reason for "a restricted compliance configuration, such as Zero Data Retention (ZDR)", as a class; noted in v2.0.1.)
 40. Anthropic Help Center, "What is Claude Tag?" support.claude.com/en/articles/15594475-what-is-claude-tag. Read in full 14 December 2026 (KST). (Describes the Activity page as listing all network calls, which conflicts with item 38; the study relies on item 38.)
+41. Anthropic, Claude Tag documentation, "Configure GitHub access." claude.com/docs/claude-tag/admins/configure-github. Read in full 19 December 2026 (KST). (Read-only level per repository, what it blocks, its default and its limits; channel managers adding repositories to their own channel; the agent as author of its pull requests, the requesting person able to approve alone and the two ways to require a second approval in GitHub.)
 
 ## Tier 4 · Security research
 
