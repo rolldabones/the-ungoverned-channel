@@ -2,6 +2,15 @@
 
 All notable changes to this case study are documented here. Superseded claims are marked in place, never deleted. The update protocol in the README defines what triggers an entry.
 
+## [2.2.0] · 2026-12-19 · Colorado: the stay in doubt and the rules as filed
+
+Update protocol trigger 3, a regulatory event. The study said that Colorado's Attorney General is stayed from enforcing SB 26-189. On 18 December 2026 xAI dismissed the action in which the stay was ordered, so that statement can no longer be relied on. The sentence on the adopted Colorado rules, carried since 6 December 2026 until the study was next re-opened, ships with it. On Michael Paik's ruling of 19 December 2026 (KST), as a further exception to one release per repository per month. No ledger row, control or prediction changes.
+
+- **`07-regulatory-mapping.md` to v1.2.0.** Section C: the stay clause is marked superseded in place, and a dated paragraph, *Colorado, the stay and the rules*, records the dismissal, what is Unknown about the stay and four provisions of 4 CCR 904-6 (Rules 2.2, 6.2, 6.3 and 9.2(D)) that bear on a channel agent.
+- **`13-sources.md` to v1.4.1.** Item 5 gains the notice of dismissal, the docket and the rules as filed. None renumbered.
+- **Read for this release, 19 December 2026 (KST):** the notice (ECF No. 31) in full; the docket; Rules 1 to 6 and 9 of the filed text in full. Rules 7 and 8 were read in part and Rules 10 to 15 were not read for this release.
+- **Version occurrences.** `README.md` masthead and How to Cite block, and `CITATION.cff` `version`, to 2.2.0. `date-released` stays 2026-12-19.
+
 ## [2.1.0] · 2026-12-19 · Read-only repository access and a second approver
 
 Update protocol trigger 1, a product change documented by the vendor. The vendor's *Configure GitHub access* page was read in full in a browser on 19 December 2026 (KST) (`13` item 41). It was not among the pages read for v2.0.0, and the date the Read-only level was added is Unknown. **No ledger row is broken; the thesis stands.** Michael Paik ruled on 19 December 2026 (KST) that the additions ship the same day, as an exception to one release per repository per month. Nothing is superseded and nothing is deleted.
