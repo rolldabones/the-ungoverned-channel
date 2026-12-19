@@ -2,6 +2,14 @@
 
 All notable changes to this case study are documented here. Superseded claims are marked in place, never deleted. The update protocol in the README defines what triggers an entry.
 
+## [2.0.3] · 2026-12-19 · Patch: production credit lines removed
+
+Patch release, on Michael Paik's ruling of 19 December 2026 (KST): production credit lines are removed from this repository. No finding, control or prediction changes. A further December release, as an exception to one release per repository per month.
+
+- **README, Provenance and bias disclosure:** states the conflict of interest itself, that the author uses Anthropic's models in his own work and that GRC Solutions Korea is working toward a partnership with Anthropic, in place of the drafting credit. The mitigations are unchanged.
+- **`CHANGELOG.md`:** the credit line is removed from earlier entries. Nothing else in them changes.
+- README and `CITATION.cff` to v2.0.3.
+
 ## [2.0.2] · 2026-12-15 · Patch: the English title of the Korean AI statute
 
 On Michael Paik's instruction of 15 December 2026 (KST), the Act's English title, given in `07` as "framework act on the development of artificial intelligence and establishment of trust" and in `13` item 4 as "Framework Act on the Development of Artificial Intelligence and Establishment of Trust", now reads "Framework Act on the Development of Artificial Intelligence and the Creation of a Foundation for Trust", the translation of the Korea Legislation Research Institute (KLRI), read on 15 December 2026 (KST) at elaw.klri.re.kr, the same correction as ai-governance-for-boards v1.9.3. A rendering of the title, not a claim: no finding, row or score changes.
@@ -9,16 +17,12 @@ On Michael Paik's instruction of 15 December 2026 (KST), the Act's English title
 - `07-regulatory-mapping.md` to v1.1.11 and `13-sources.md` to v1.3.2.
 - README masthead and How to Cite block, and `CITATION.cff` `version` and `date-released`, to 2.0.2.
 
-Prepared with Claude, approved by Michael Paik.
-
 ## [2.0.1] · 2026-12-14 · Patch: the reason for the other exclusions narrowed
 
 v2.0.0 recorded the vendor's reason for the Zero Data Retention (ZDR) exclusion and called the reason for the other exclusions Unknown. The vendor's troubleshooting page (`13` item 39), read for v2.0.0, gives the same reason, retention of channel memory and session transcripts, for "a restricted compliance configuration, such as Zero Data Retention (ZDR)", as a class, and the data-lifecycle page uses the same class. Neither page says whether the customer-managed encryption (CMEK) and HIPAA configurations belong to it. "Unknown" is superseded in place by that narrower statement; the absence of data residency still has no stated reason. Found by Michael Paik's grading read of the LinkedIn post on the re-run, 14 December 2026; missed by the v2.0.0 review.
 
 - `03-product-architecture.md` to v1.2.1, `05-feature-control-ledger.md` to v1.3.1, `07-regulatory-mapping.md` to v1.1.10 and `13-sources.md` to v1.3.1. No finding, row or score changes.
 - README masthead and How to Cite block, and `CITATION.cff` `version`, to 2.0.1. `date-released` stays 2026-12-14.
-
-Prepared with Claude, approved by Michael Paik.
 
 ## [2.0.0] · 2026-12-14 · General-availability edition: the re-run at general availability
 
@@ -37,8 +41,6 @@ Claude Tag became generally available in Slack on 8 December 2026, on the Team a
 - **Not re-read for this release:** `01`, `04`, `06` and `14`. They are unchanged and are re-read at the next scheduled sweep.
 - **Version occurrences.** `README.md` masthead, What this is and How to Cite block, and `CITATION.cff` `version` and `date-released`, to 2.0.0 and 2026-12-14.
 
-Prepared with Claude, approved by Michael Paik.
-
 ## [1.6.0] · 2026-11-27 · Vendor re-check under update protocol trigger 1: transcripts readable, sessions can expire
 
 The vendor's *Data lifecycle and deletion* page (`13` item 32), re-read in a browser on 27 November 2026 (KST) after an outside reader flagged the change, no longer says what the study quoted on 15 October 2026. Two product changes, date of change Unknown: (1) on the Enterprise plan with the Compliance API enabled, an organization can list Claude Tag sessions and read their transcripts through the API, which still cannot delete them; (2) a Claude Tag **Retention policy**, in beta and available to a limited set of organizations, lets an Owner set a period of 30 days or more after which inactive sessions are deleted with their transcripts, not memory. Data exports still exclude transcripts and memory, memory still does not expire, and no control deletes a single thread's transcript. A currency update, not a correction of substance: the study was accurate when read. Every superseded claim is marked in place and nothing is deleted.
@@ -54,42 +56,42 @@ The vendor's *Data lifecycle and deletion* page (`13` item 32), re-read in a bro
 
 ## [1.5.10] · 2026-11-26 · Patch: archived neighbors labeled
 
-- **README, Part of the ecosystem:** the 2 archived neighbors are marked "archived edition", with one sentence pointing to DISPOSITION.md. No study file changed. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions. No file is added, removed, renamed or moved. Prepared with Claude, approved by Michael Paik.
+- **README, Part of the ecosystem:** the 2 archived neighbors are marked "archived edition", with one sentence pointing to DISPOSITION.md. No study file changed. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions. No file is added, removed, renamed or moved.
 - README and `CITATION.cff` to v1.5.10.
 
 ## [1.5.9] · 2026-11-26 · Patch: the memory state persists; file 04 corrected against Q5
 
 - **`04-the-multiplayer-problem.md` to v1.0.2.** The paragraph on output-level accountability closed on "a memory state that no longer exists". **Superseded in place.** The study's own Q5 (`12-open-questions.md`, resolved 15 October 2026) records that earlier versions of a scope's memory remain stored until the scope's data is deleted, and the same file's item 1 already says so. The state persists with the vendor; what an Owner views is the current memory files. The finding on attribution stands and is not re-scored: the mapping from output to responsible human contribution is still not well defined.
-- README and `CITATION.cff` to v1.5.9. No other study file changed. Account review of 10 November 2026, High finding (CSV row 1530, ruling #83), accepted by Michael Paik that day (`account-maintenance/reviews/2026-11-10/Recommended_Rulings_Account_v0.2.md`); worked ahead of the repository's rotation slot on his ruling of 26 November 2026. Prepared with Claude, approved by Michael Paik.
+- README and `CITATION.cff` to v1.5.9. No other study file changed. Account review of 10 November 2026, High finding (CSV row 1530, ruling #83), accepted by Michael Paik that day (`account-maintenance/reviews/2026-11-10/Recommended_Rulings_Account_v0.2.md`); worked ahead of the repository's rotation slot on his ruling of 26 November 2026.
 
 ## [1.5.8] · 2026-11-09 · Patch: the License section points to LICENSING.md
 
 - README, License, new section: the license and one line pointing to `rolldabones/LICENSING.md` (v1.0.0, new), which states that CC BY-SA 4.0 permits commercial use and how it sits beside the account's NonCommercial repositories; the README had no License section.
-- README and `CITATION.cff` to v1.5.8. No study file changed. Train D of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+- README and `CITATION.cff` to v1.5.8. No study file changed. Train D of the improvement rotation (review of 24 October 2026).
 
 ## [1.5.7] · 2026-11-03 · Patch: the README links its files
 
 - README Structure: every file name in the table is a link (the README linked none of its 18 files), with rows for `CONTRIBUTING.md`, `CITATION.cff` and `LICENSE.md`; the reader paths under the table link the file numbers they name. No study file changed. Train C of the improvement rotation (review of 24 October 2026).
-- README and `CITATION.cff` to v1.5.7. Prepared with Claude, approved by Michael Paik.
+- README and `CITATION.cff` to v1.5.7.
 
 ## [1.5.6] · 2026-11-02 · Patch: Article 111(2) stated from the Official Journal
 
 - `07-regulatory-mapping.md` v1.1.8: the grandfathering parenthetical said systems avoid full obligations "until substantially modified", the defined Article 3(23) term with its own Article 25 consequences; Article 111(2), as replaced by Regulation (EU) 2026/1744, Article 1, point (39)(a), turns on "significant changes in their designs" from the date Chapter III applies, with public-authority systems to comply by 2 August 2030. Struck and corrected in place, Official Journal text read on EUR-Lex on 2 November 2026 (KST). Found by the whole-account review of 24 October 2026 (reader report 02); train B.
-- README and `CITATION.cff` to v1.5.6. Prepared with Claude, approved by Michael Paik.
+- README and `CITATION.cff` to v1.5.6.
 
 ## [1.5.5] · 2026-11-02 · Patch: C6 re-cut on the resolved Q1
 
 - `09-compensating-controls.md` v1.1.3, C6 (Rehearsed Exit): no longer treats memory disposition as unconfirmed; it states the documented behavior that `12` Q1 resolved on 15 October 2026 (removing the agent deletes nothing; Remove this scope deletes the channel's sessions, transcripts, memory, routines and artifacts; workspace disconnect or uninstall deletes everything) and makes the rehearsal confirm that behavior, with a check for a legal hold before scope removal is rehearsed on live data. Found by the whole-account review of 24 October 2026 (reader report 02); train B.
-- README and `CITATION.cff` to v1.5.5. Prepared with Claude, approved by Michael Paik.
+- README and `CITATION.cff` to v1.5.5.
 
 ## [1.5.4] · 2026-11-02 · Patch: the X.AI v. Weiser stay
 
 - `07-regulatory-mapping.md` and `13-sources.md`: the Colorado entries add the enforcement stay, *X.AI LLC v. Weiser*, No. 1:26-cv-01515 (D. Colo. Apr. 27, 2026) (minute order, ECF No. 24), which `rolldabones/DOCTRINE.md` section 3.3 treats as reaching SB 26-189; dated in place as added 2 November 2026; the two files' status lines to v1.1.7 and v1.2.2. Found by the whole-account review of 24 October 2026 (reader report 02); train B of the improvement rotation.
-- README and `CITATION.cff` to v1.5.4. Prepared with Claude, approved by Michael Paik.
+- README and `CITATION.cff` to v1.5.4.
 
 ## [1.5.3] · 2026-10-20 · Patch: review corrections
 
-Independent review of 20 October 2026; changes made with Claude, approved by Michael Paik. Every superseded claim is struck in place with a dated note, and nothing is deleted.
+Independent review of 20 October 2026. Every superseded claim is struck in place with a dated note, and nothing is deleted.
 
 - **Withdrawn claim propagated.** The pre-v1.5.0 claim that channel memory is non-enumerable is struck wherever it survived (`03`, `04`, `06`, `07`); the erasure and discovery point now rests on session transcripts, which cannot be deleted per thread, and on earlier memory versions, stored until the scope's data is deleted (UNG-01).
 - **Predictions register.** P4 is registered for the thesis, not against it (`11`, `10`, `05`), and its outcome reads "Confirmed early (inferred)", with the inference stated (UNG-02, UNG-03).

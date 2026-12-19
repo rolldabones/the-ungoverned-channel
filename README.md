@@ -2,7 +2,7 @@
 
 **A living case study of agentic AI in multiplayer workflows: Claude in Slack and Claude Tag**
 
-**Version:** 2.0.2 · **Status:** [✓ general-availability edition · living document, updated as new information arises] · **Last updated:** 15 December 2026 (Asia/Seoul)
+**Version:** 2.0.3 · **Status:** [✓ general-availability edition · living document, updated as new information arises] · **Last updated:** 19 December 2026 (Asia/Seoul)
 **Author:** Son-U Michael Paik · **License:** CC BY-SA 4.0
 
 ---
@@ -66,7 +66,7 @@ Each update bumps the version, logs the change and, where a prior claim is revis
 
 ## Provenance and bias disclosure
 
-This case study was drafted with Claude, an Anthropic model, analyzing an Anthropic product. That is a structural conflict and it is not waved away. Mitigations: the analysis privileges independent security research and adversarial framings over vendor statements; vendor self-reports are labeled as such and given no evidentiary weight; and the predictions register creates accountability the drafting process cannot retract. Readers should nonetheless apply independent judgment.
+This case study analyzes an Anthropic product. The author uses Anthropic's models in his own work, and GRC Solutions Korea is working toward a partnership with Anthropic through the Claude Partner Network. That is a structural conflict and it is not waved away. Mitigations: the analysis privileges independent security research and adversarial framings over vendor statements; vendor self-reports are labeled as such and given no evidentiary weight; and the predictions register creates accountability the drafting process cannot retract. Readers should nonetheless apply independent judgment.
 
 ## Corrections and contributions
 
@@ -98,7 +98,7 @@ CC BY-SA 4.0 ([LICENSE.md](LICENSE.md)). Commercial use is permitted under this 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *The Ungoverned Channel: A Living Case Study of Agentic AI in Multiplayer Workflows*, v2.0.2. 2026. https://github.com/rolldabones/the-ungoverned-channel
+> Paik, Son-U Michael. *The Ungoverned Channel: A Living Case Study of Agentic AI in Multiplayer Workflows*, v2.0.3. 2026. https://github.com/rolldabones/the-ungoverned-channel
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
