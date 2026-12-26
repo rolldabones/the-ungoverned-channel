@@ -2,6 +2,15 @@
 
 All notable changes to this case study are documented here. Superseded claims are marked in place, never deleted. The update protocol in the README defines what triggers an entry.
 
+## [2.2.2] · 2026-12-26 · Colorado: two docket entries and the Attorney General's letter
+
+Update protocol trigger 3, a regulatory event. On Michael Paik's rulings of 26 December 2026 (KST). A further December release, as an exception to one release per repository per month, on his instruction of that day to run the session planned for 4 January 2027 early. No ledger row, control or prediction is broken.
+
+- **`07-regulatory-mapping.md` to v1.2.1.** Section C, *The stay*: a dated addition records the termination of the civil case on 22 December 2026 (ECF No. 32), the notice of voluntary dismissal by the United States on 23 December 2026 (ECF No. 33) and the Attorney General's cover letter of 11 December 2026 on enforcement in the first three months, with its limits. Whether the stay has any force is still Unknown.
+- **`13-sources.md` to v1.4.3.** Item 5 gains the two docket entries and the letter. None renumbered.
+- **Read for this release, 26 December 2026 (KST):** the CourtListener docket in a browser; ECF No. 33 itself was not read. The letter was read from a copy retrieved on 25 December 2026, not in a browser.
+- **Version occurrences.** `README.md` masthead and How to Cite block, and `CITATION.cff` `version` and `date-released`, to 2.2.2 and 26 December 2026.
+
 ## [2.2.1] · 2026-12-24 · Session deletion and the retention setting
 
 Update protocol trigger 1, a product change documented by the vendor. The vendor's changelog entry on deleting sessions and its data-lifecycle page were read in a browser on 24 December 2026 (KST). On Michael Paik's rulings of 18 and 19 December 2026. A further December release, as an exception to one release per repository per month, on his instruction of 24 December 2026 to run the January sweep early. No ledger row, control or prediction is broken.
