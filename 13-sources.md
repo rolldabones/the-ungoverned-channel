@@ -1,6 +1,6 @@
 # 13 · Sources
 
-**Status:** [↻ living record] · v1.4.3 · 26 December 2026 (KST)
+**Status:** [↻ living record] · v1.5.0 · 28 December 2026 (KST)
 
 Tiered per the authority hierarchy in `01`. Sources are cited in the tier they occupy, not the tier their confidence implies. Accessed 11–12 July 2026 unless noted.
 
@@ -11,6 +11,10 @@ Tiered per the authority hierarchy in `01`. Sources are cited in the tier they o
 3. Council of the EU, press release on provisional agreement, 7 May 2026 (updated 18 May 2026). consilium.europa.eu.
 4. Korea, Framework Act on the Development of Artificial Intelligence and the Creation of a Foundation for Trust, effective 22 January 2026.
 5. Colorado, SB 26-189 (Automated Decision-Making Technology Act), 2026 Colo. Sess. Laws ch. 131, signed 14 May 2026, effective 1 January 2027; ~~repeals and replaces SB 24-205 (Colorado AI Act, 2024), which never took effect~~ [corrected 20 October 2026] repeals and reenacts SB 24-205 (Colorado AI Act, 2024), whose duties, delayed to 30 June 2026, were never enforced (as reported). Duties: notice before use, and after an adverse outcome an explanation and rights to correct personal data and to meaningful human review and reconsideration (C.R.S. 6-1-1704, 6-1-1705, as reenacted). [added 2 November 2026] Enforcement stayed by *X.AI LLC v. Weiser*, No. 1:26-cv-01515 (D. Colo. Apr. 27, 2026) (minute order, ECF No. 24), which on its terms reaches SB 26-189; docket text read 20 October 2026 (see `rolldabones/DOCTRINE.md` section 3.3). [added 19 December 2026 (KST)] xAI's notice of dismissal without prejudice, ECF No. 31, 18 December 2026, read in full, and the docket as CourtListener publishes it, last updated 18 December 2026, both read 19 December 2026 (KST): storage.courtlistener.com/recap/gov.uscourts.cod.253513/gov.uscourts.cod.253513.31.0.pdf and courtlistener.com/docket/73171074/x-ai-llc-v-weiser. Implementing rules, 4 CCR 904-6, final text as filed with the Secretary of State on 9 December 2026, Rules 1 to 6 and 9 read in full 19 December 2026 (KST) at coag.gov/app/uploads/2026/12/AdoptedRules02026-00360.pdf; adoption, publication and effective dates from the Secretary of State's eDocket, tracking number 2026-00360, read the same day. [added 26 December 2026] The docket entries of 22 and 23 December 2026 (ECF Nos. 32 and 33), read on the same CourtListener docket on 26 December 2026 (KST); the Attorney General's cover letter of 11 December 2026, https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf, read on 26 December 2026 (KST) from a copy retrieved on 25 December 2026.
+
+<!-- The comment ends the list above, so that the number below displays as written. -->
+
+43. Korea, Attorney-at-Law Act (변호사법), Article 26-2, inserted 19 February 2026, in force 20 February 2027. [law.go.kr](https://www.law.go.kr/법령/변호사법). Article 26-2 read in Korean 27 and 28 December 2026 (KST); the page does not yet show the Addenda (item 44). (A right to decline to disclose; four exceptions, one of them serious public-interest need; silent on contested claims, seizure, exclusion, waiver other than by consent and in-house counsel.)
 
 ## Tier 2 · Official guidance and reputable legal analysis of Tier 1 acts
 
@@ -28,6 +32,8 @@ Tiered per the authority hierarchy in `01`. Sources are cited in the tier they o
 14. Slack Marketplace, Claude app listing: security and data-handling disclosures, data processing agreement (DPA) reference, retention pointers. slack.com/marketplace/A08SF47R6P4-claude.
 15. Anthropic Help Center, "Get started with Claude in Slack." support.claude.com/en/articles/11506255-get-started-with-claude-in-slack. (Describes the 3 August 2026 transition of Claude in Slack to Claude Tag. Read on 13 August 2026 (KST), the documented mechanism is in-place replacement with an account-specific Legacy deprecation cutover, not a blanket forced migration on that date; the annotation previously characterized it as a switchover and is corrected. Also covers legacy app surfaces and admin approval. **Superseded 15 October 2026 (KST)** as the source for the cutover mechanism by ~~items 31 and 32~~ item 31: the help-center article still read "August 3, 2026" when re-fetched on 15 October 2026, while the migration page records the retirement of the Legacy version on 5 October 2026. [Corrected 20 October 2026: item 32 does not concern the cutover. Re-fetched on 20 October 2026, the URL resolves to a page titled "Work with Claude Tag" that no longer carries the "August 3" text.])
 16. Anthropic, Claude Code documentation, "Claude Code in Slack." code.claude.com/docs/en/slack. (Vendor caution that Claude "may follow directions from other messages in the context" and should be used only in trusted Slack conversations; Claude Tag replacement notice.)
+
+<!-- The comment ends the list above, so that the numbers below display as written. -->
 
 31. Anthropic, Claude Tag documentation, "Migrate from the earlier Claude in Slack." claude.com/docs/claude-tag/admins/migrate-from-earlier. Read 13 August 2026 (KST) for v1.4.0 and re-read 15 October 2026 (KST). (In-place replacement, no data migrates, default-to-New at pairing; since 5 October 2026 the Legacy version no longer answers in paired workspaces and cannot be re-selected; skills repositories; public beta.)
 32. Anthropic, Claude Tag documentation, "Data lifecycle and deletion." claude.com/docs/claude-tag/concepts/data-lifecycle. Read 15 October 2026 (KST). (What Anthropic stores, including session transcripts holding edited and deleted messages and connected-tool data; no automatic retention period during the beta; `/remove @Claude` deletes nothing; Remove this scope and workspace disconnect delete; memory-files view and Owner deletion of entries; transcripts and memory outside data exports and the Compliance API; deletions audit-logged.) **Re-read 27 November 2026 (KST)** in a browser after an outside reader flagged the change; a page-summarizing fetch the same day still returned the earlier text. (Now: an optional Claude Tag **Retention policy**, in beta and available to a limited set of organizations, deleting sessions inactive longer than an Owner-set period of 30 days or more with their transcripts, not memory; another retention period covering cloud sessions can also delete sessions; on the Enterprise plan with the Compliance API enabled, sessions can be listed and transcripts read, not deleted; transcripts and memory still outside data exports.) Re-read in full 14 December 2026 (KST): session retention period of 30 to 36,500 days on the Enterprise plan, not open to every organization; a single session deletable through a Compliance API endpoint in beta; deletions started in Slack and those made by the retention period not recorded in the audit log; a restricted compliance configuration adopted after pairing deletes nothing and stops Claude. Re-read 24 December 2026 (KST): the retention setting, "Retention period for Claude Tag sessions", is tied to the Enterprise plan and no longer called beta or limited to some organizations; the page adds that an Owner who sees neither row does not have access; the session-delete endpoint is still in beta.
@@ -60,6 +66,10 @@ Tiered per the authority hierarchy in `01`. Sources are cited in the tier they o
 27. Tessl, "Claude Code comes to Slack as team chat and coding converge," 16 December 2025. tessl.io/blog/claude-code-comes-to-slack-as-team-chat-and-coding-converge.
 28. Grip Security, "Claude Tag Security: Governing AI Identities in Slack," 30 June 2026, security-vendor blog, syndicated via Security Boulevard. grip.security/blog/claude-tag-security. (Cited for the service-account framing of agent identities only, not for product-fact claims.)
 
+<!-- The comment ends the list above, so that the number below displays as written. -->
+
+44. Law Times (Korea), report of 11 March 2026 on Article 26-2 of the Attorney-at-Law Act. (Cited for one reported point only: Supreme Court decision 2024Mo730 of 20 February 2026. The decision was not read.) For the text of the Addenda, Articles 1 and 2: Kim & Chang, note on the amended Act, [kimchang.com](https://www.kimchang.com/ko/insights/detail.kc?sch_section=4&idx=34081), read 28 December 2026 (KST).
+
 ## Tier 6 · Vendor marketing and self-reports (no evidentiary weight)
 
 29. Anthropic statement that 65 percent of its product team's code is created through its internal Claude Tag (launch materials, 23 June 2026).
@@ -71,6 +81,7 @@ Windowsnews.ai coverage of Claude Tag was reviewed and excluded: quoted expert c
 
 ## Superseded citation routes
 
+- v2.2.3 (28 December 2026, KST) adds items 43 and 44, the Korean Attorney-at-Law Act and a press report on it, after the items of their tier, so that no existing item is renumbered.
 - v1.0.0 cited the PromptArmor demonstration only through Chen et al. (SecAlign); the primary disclosure is now cited directly (item 19; this line read "item 18" until 15 October 2026 and is corrected).
 - v2.0.0 (14 December 2026, KST) adds items 34 to 40 in Tier 3 after item 33, so that no existing item is renumbered.
 - v1.5.0 (15 October 2026, KST) adds the three vendor pages as items 31 to 33 in Tier 3, out of numerical sequence so that no existing item is renumbered, and marks item 15 superseded as the source for the cutover mechanism.

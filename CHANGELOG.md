@@ -2,6 +2,27 @@
 
 All notable changes to this case study are documented here. Superseded claims are marked in place, never deleted. The update protocol in the README defines what triggers an entry.
 
+## [2.2.3] · 2026-12-28 · Korea's Article 26-2, and attribution and deletion made consistent
+
+On Michael Paik's rulings of 28 December 2026 (KST) after a full read of the twelve repositories that are not archived. A further December release, on his instruction of the same day. No prediction is broken and no control is added. Superseded statements are struck and dated in place unless listed below as reworded.
+
+- **Korea, new in `08` (v1.3.0), with `01` (v1.0.4), `12` Q9 (v1.4.2) and `13` items 43 and 44 (v1.5.0):** Article 26-2 of the Attorney-at-Law Act takes effect on 20 February 2027. The study states what the text gives, its exceptions and what it leaves open, and does not treat it as the attorney-client privilege of United States law. Read in Korean at law.go.kr on 27 and 28 December 2026; the Addenda were read only as Kim & Chang quotes them, and Supreme Court decision 2024Mo730 was not read.
+- **Request-level attribution is partial (`01`, `02` v1.4.1, `03` v1.3.1, `04` v1.0.3, `05` row 9 v1.4.2):** the vendor states that there is no per-action log of every task and who asked. Passages that still said the console shows who asked are struck.
+- **Deletion (`03`, `04`, `05` row 2, `06` v1.1.4, `07` v1.2.2, `08`):** a single session can be deleted on the Enterprise plan with the Compliance API enabled. Passages that said no transcript can be deleted alone are struck or narrowed.
+- **`04` and `05` row 1:** an unowned output leaves accountability unallocated; it does not default upward.
+- **`07`:** the disclosure of deep fakes, Article 50(4), first subparagraph, joins the deployer duties. Korea's duties attach to an AI business operator (Article 2(7) of the AI Framework Act), and a company that only uses the agent in its own work is not named as one.
+- **`10` (v1.0.5):** what became of prediction P2.
+- **`13`:** the numbers of the list display as written.
+
+**Reworded without a mark in the text; the old wording is kept here**
+
+- `README.md`, conflict of interest: "the analysis privileges independent security research and adversarial framings over vendor statements". It now says that product facts come from vendor documentation and that independent research ranks above vendor marketing, which is what `01` does.
+- `10`, objection 5: "You are Claude, and this is theater: an Anthropic model performing skepticism about an Anthropic product to buy credibility." The objection is now put to the author.
+- `14` (v1.0.4): "pre-authorization of specified work is impossible by construction" is now said of each act, since a bounded class can be authorized beforehand. In the list of possible resolutions, thresholds "reviewed quarterly" gain a limit for acts that cannot be undone.
+- `06`: skills "belong in the privileged-change scope" of C11 (`09`). C11 does not name skills, and the text now says so.
+- `CONTRIBUTING.md` (v1.2.1): file 14, not the README, calls enterprise questions the most valuable contribution; contributors are credited where they consent.
+- **Version occurrences.** `README.md` masthead and How to Cite block, and `CITATION.cff`, to 2.2.3 and 28 December 2026.
+
 ## [2.2.2] · 2026-12-26 · Colorado: two docket entries and the Attorney General's letter
 
 Update protocol trigger 3, a regulatory event. On Michael Paik's rulings of 26 December 2026 (KST). A further December release, as an exception to one release per repository per month, on his instruction of that day to run the session planned for 4 January 2027 early. No ledger row, control or prediction is broken.

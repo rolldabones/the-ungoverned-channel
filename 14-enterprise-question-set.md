@@ -1,6 +1,6 @@
 # 14 · The Enterprise Question Set: Pre-Deployment Questions for Agentic AI, with Possible Resolutions
 
-**Status:** [↻ living record, work in progress by design] · v1.0.3 · 20 October 2026 (KST)
+**Status:** [↻ living record, work in progress by design] · v1.0.4 · 28 December 2026 (KST)
 
 ## How to use this file
 
@@ -39,12 +39,12 @@ A useful framing test for any resolution: in a responsibility matrix, the agent 
 *Possible resolutions:* (1) A written task taxonomy per space: permitted classes, prohibited classes, escalation for the unclassified. (2) A standing classification function that periodically samples what the agent is actually asked to do and compares it against the taxonomy and against whatever high-risk categories the applicable regimes define. (3) Prohibited-use detection through log review keyed to sensitive verbs (rank candidates, assess performance, score, approve). (2) is the study's principal original recommendation (C9) and generalizes to every agentic deployment.
 
 **E5. Is unprompted action permitted at all, and under what conditions?**
-*Why:* Proactive or ambient behavior inverts authorization: the agent selects its own tasks, so pre-authorization of specified work is impossible by construction (ledger row 4).
+*Why:* Proactive or ambient behavior inverts authorization: the agent selects its own tasks, so pre-authorization of each act is impossible by construction; what can be authorized beforehand is a bounded class of acts, with limits enforced outside the agent (ledger row 4).
 *Possible resolutions:* (1) Off, categorically. (2) Off by default, enabled per space on a documented risk assessment signed by the space owner. (3) Notify-only proactivity: the agent may flag and suggest but never execute unprompted. (4) Full proactivity in designated low-stakes spaces only. Option 3 is underused and preserves much of the feature's value at a fraction of its risk; vendors should be pressed to support it as a distinct mode.
 
 **E6. Which actions require human confirmation, and where does the confirmation occur?**
 *Why:* An agent manipulated or mistaken mid-task will carry the error across every stage unless a gate interrupts it; a gate inside the same compromised channel can itself be spoofed or socially engineered.
-*Possible resolutions:* (1) A high-impact action list (external sends, record modification, financial movement, merges to protected code, permission changes) each requiring confirmation through a surface outside the agent's workspace. (2) Two-person confirmation for irreversible actions. (3) Value and volume thresholds below which actions proceed unconfirmed, reviewed quarterly. Note the structural caveat: gates implemented as instructions to the agent are policies the model is asked to honor, not architecture; prefer gates enforced by the connected system (branch protection, payment approval workflows) over gates enforced by prompt.
+*Possible resolutions:* (1) A high-impact action list (external sends, record modification, financial movement, merges to protected code, permission changes) each requiring confirmation through a surface outside the agent's workspace. (2) Two-person confirmation for irreversible actions. (3) Value and volume thresholds below which actions proceed unconfirmed, reviewed quarterly; an action that cannot be undone qualifies only where the authorization names that kind of action and says why. Note the structural caveat: gates implemented as instructions to the agent are policies the model is asked to honor, not architecture; prefer gates enforced by the connected system (branch protection, payment approval workflows) over gates enforced by prompt.
 
 ## C. Identity and access
 

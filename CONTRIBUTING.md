@@ -1,6 +1,6 @@
 # Contributing
 
-**Status:** [✓ final] · v1.2.0 · 12 July 2026
+**Status:** [✓ final] · v1.2.1 · 28 December 2026 (KST)
 
 This is a single-author case study with an open door. Contributions improve it; they do not co-author it. One named human remains accountable for every claim in the repository, which is the repository practicing its own control C1 (`09-compensating-controls.md`).
 
@@ -8,7 +8,7 @@ This is a single-author case study with an open door. Contributions improve it; 
 
 1. **Resolutions of open questions (Q-series).** Any item in `12-open-questions.md`, resolved against vendor documentation, direct vendor response or authoritative reporting. State the source; it will be tiered per the authority hierarchy in `01-abstract-and-method.md` and added to `13-sources.md`.
 2. **Factual corrections.** A claim, the correction and a source. Corrections against higher-tier sources displace claims resting on lower tiers; the superseded claim is marked, not deleted.
-3. **Enterprise questions (E-series).** Questions from real deployment experience, for `14-enterprise-question-set.md`, with a one-line "why it matters" and at least one possible resolution. The README calls these the most valuable contribution, and it means it.
+3. **Enterprise questions (E-series).** Questions from real deployment experience, for `14-enterprise-question-set.md`, with a one-line "why it matters" and at least one possible resolution. File 14 calls these the most valuable kind of contribution, and it means it.
 4. **Sources.** Primary or higher-tier sources for claims currently resting on secondary ones, and prediction-relevant events for `11-predictions-register.md`.
 5. **Counterarguments.** Objections to the analysis strong enough to join the stress-test set in `10-verdict.md`.
 
@@ -26,6 +26,6 @@ Version bump, changelog entry and, where a prior claim is revised, a visible sup
 
 ## License
 
-Contributions are accepted under the repository license, CC BY-SA 4.0, and are credited in the changelog.
+Contributions are accepted under the repository license, CC BY-SA 4.0, and are credited in the changelog where the contributor consents.
 
 Final Liability rests with the Human.
