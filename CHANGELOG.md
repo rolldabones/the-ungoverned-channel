@@ -2,6 +2,13 @@
 
 All notable changes to this case study are documented here. Superseded claims are marked in place, never deleted. The update protocol in the README defines what triggers an entry.
 
+## [2.2.4] · 2026-12-28 · One sentence of the verdict
+
+Patch release, after a second reading of the day's earlier release, on Michael Paik's instruction of 28 December 2026 (KST). Corrections only. A further December release, on the same instruction.
+
+- **`10` (v1.0.6):** rows 2 and 9 of the ledger are open to a vendor's fix. The sentence said that fixes are available, which `05` row 9 and the same paragraph contradict. No prediction, control or verdict changes.
+- README and `CITATION.cff` to v2.2.4.
+
 ## [2.2.3] · 2026-12-28 · Korea's Article 26-2, and attribution and deletion made consistent
 
 On Michael Paik's rulings of 28 December 2026 (KST) after a full read of the twelve repositories that are not archived. A further December release, on his instruction of the same day. No prediction is broken and no control is added. Superseded statements are struck and dated in place unless listed below as reworded.
